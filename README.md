@@ -189,3 +189,5 @@ Although 'design systems', 'ui libraries', and 'pattern libraries' are different
 ### Credits
 
 Cover icon: 'Solar System' by Andrejs Kirma from the Noun Project
+
+- [JSON Viewer & Formatter](https://neocortexai.in/json-viewer) - Fast, privacy-first JSON viewer, formatter, pretty printer, and editor for Chrome.
